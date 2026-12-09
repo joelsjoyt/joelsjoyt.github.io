@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Portfolio | Joel S Joy</title>
+        <link rel="stylesheet" href="assets/style.css">
+    </head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">JOEL S JOY<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a class="active" href="portfolio.html">Portfolio</a>
+            <a href="education.html">Education</a>
+            <a href="index.html#contact">Contact</a>
+            <button class="theme-toggle" aria-label="Toggle color theme">☼</button>
+        </nav>
+    </header>
+<main class="page-main">
+    <section class="page-hero">
+        <p class="eyebrow">SELECTED WORK & EXPERIMENTS</p>
+        <h1>Portfolio<span>.</span></h1>
+        <p>Projects across software, AI, IoT and engineering. Use the filters to explore.</p>
+    </section>
+    <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All projects</button>
+        <button class="filter" data-filter="software">Software</button>
+        <button class="filter" data-filter="iot">IoT & hardware</button>
+        <button class="filter" data-filter="ai">AI & research</button>
+    </div>
+    <section class="portfolio-grid">
+    <article class="project-card portfolio-item" data-category="software">
+        <div class="project-art art-blue">₿</div>
+        <div class="project-body">
+            <div class="tags">
+                <span>Next.js</span><span>Tailwind</span><span>Node.js</span><span>APIs</span>
+            </div>
+            <h3>SoloLuck</h3>
+            <p>A Bitcoin solo mining calculator featuring network statistics, mining probability estimates and dynamic block information.</p>
+            <a href="https://sololuck.com/" target="_blank" rel="SoloLuck project link">Live project ↗</a>
+        </div>
+    </article>
+    <article class="project-card portfolio-item" data-category="ai">
+        <div class="project-art art-green">◉</div>
+        <div class="project-body">
+            <div class="tags">
+                <span>NodeMCU</span><span>TensorFlow</span><span>Cloud</span>
+            </div><h3>SWAP — Sewage Waste Analyzer & Predictor <small>2020</small>
+                </h3>
+                <p>Reboot Kerala 2020 project combining connected hardware and machine-learning concepts for sewage waste analysis.</p>
+                <span class="muted">Offline · No repo available</span>
+            </div>
+    </article>
+    <article class="project-card portfolio-item" data-category="iot">
+        <div class="project-art art-violet">♧</div>
+        <div class="project-body">
+            <div class="tags">
+                <span>NodeMCU</span><span>Sensors</span><span>IoT</span>
+            </div>
+            <h3>Automatic plant watering system <small>2018</small>
+            </h3>
+            <p>Academic project - Automated watering system with ambient temperature monitoring.</p>
+            <span class="muted">Offline · No repo available</span>
+        </div>
+    </article>
+    <article class="project-card portfolio-item" data-category="iot">
+        <div class="project-art art-orange">⌂</div>
+        <div class="project-body">
+            <div class="tags"><span>NodeMCU</span><span>IFTTT</span><span>Blynk</span></div>
+            <h3>Voice-assisted home automation <small>2017</small>
+            </h3>
+            <p>Academic project - Home automation prototype controlled through Google Assistant integrations.</p>
+            <span class="muted">Offline · No repo available</span>
+        </div>
+    </article>
+    </section>
+    <section class="section research">
+        <p class="eyebrow">WRITING & RESEARCH</p>
+        <h2>Research papers</h2>
+        <div class="research-list">
+            <article>
+                <span>01</span>
+                <div><h3>ALIS — Advanced Logical Intelligent System</h3></div><a href="https://doi.org/10.30534/ijiscs/2019/23822019" target="_blank" rel="ALIS paper link">Read paper ↗</a>
+            </article>
+            <article>
+                <span>02</span>
+                <div><h3>LIAM — Logistic and Intelligent Agricultural Model</h3></div><a href="https://doi.org/10.30534/ijacst/2020/01962020" target="_blank" rel="LIAM paper link">Read paper ↗</a>
+            </article>
+        </div>
+    </section>
+</main>
+<footer>
+    <span>© <span id="year"></span> JOEL S JOY · Engineer</span><span>Built for GitHub Pages</span>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
